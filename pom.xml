@@ -44,7 +44,7 @@
         <version.junit>5.14.5</version.junit>
         <version.assertj>3.27.7</version.assertj>
         <version.mockito>5.25.0</version.mockito>
-        <version.logcaptor>2.13.0</version.logcaptor>
+        <version.logcaptor>2.13.1</version.logcaptor>
         <version.logback>1.6.8</version.logback>
 
         <version.jacoco-maven-plugin>0.8.16</version.jacoco-maven-plugin>
