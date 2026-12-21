@@ -45,7 +45,7 @@
         <version.assertj>3.27.7</version.assertj>
         <version.mockito>5.25.0</version.mockito>
         <version.logcaptor>2.13.1</version.logcaptor>
-        <version.logback>1.6.8</version.logback>
+        <version.logback>1.6.10</version.logback>
 
         <version.jacoco-maven-plugin>0.8.16</version.jacoco-maven-plugin>
         <version.maven-surefire-plugin>3.7.0</version.maven-surefire-plugin>
